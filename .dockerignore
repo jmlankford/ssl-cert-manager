@@ -1,0 +1,44 @@
+# Dependencies — reinstalled inside the image
+node_modules
+**/node_modules
+.pnpm-store
+
+# Build artifacts
+.next
+**/.next
+.turbo
+dist
+
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Environment files — injected at runtime, never baked into the image
+.env
+.env.local
+.env.*.local
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode
+.idea
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Drizzle metadata (not needed at runtime)
+drizzle/meta
+packages/db/migrations
+
+# Docs
+README.md
+CLAUDE.md
+
+# Separate sub-project
+ssl-manager/
