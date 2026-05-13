@@ -1,0 +1,27 @@
+{
+  "name": "lankamerica-invest",
+  "private": true,
+  "packageManager": "pnpm@9.15.4",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": "20.x"
+  },
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "lint": "turbo lint",
+    "type-check": "turbo type-check",
+    "db:push": "pnpm --filter @lankamerica/db db:push",
+    "db:generate": "pnpm --filter @lankamerica/db db:generate",
+    "db:migrate": "pnpm --filter @lankamerica/db db:migrate",
+    "db:studio": "pnpm --filter @lankamerica/db db:studio",
+    "db:seed": "pnpm --filter @lankamerica/db db:seed"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.4",
+    "typescript": "^5.7.3"
+  }
+}
